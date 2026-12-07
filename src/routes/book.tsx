@@ -77,12 +77,14 @@ export const Route = createFileRoute("/book")({
             "@type": "AutomotiveBusiness",
             name: "Grand Duke Automotive",
             telephone: "+15043502935",
-            email: "info@grandduke.com",
+            email: "info@granddukeautomotive.com",
             address: {
               "@type": "PostalAddress",
-              streetAddress: "1234 Main Street",
-              addressLocality: "City",
-              addressCountry: "Country",
+              streetAddress: "1040 Old Spanish Trail",
+              addressLocality: "Slidell",
+              addressRegion: "LA",
+              postalCode: "70458",
+              addressCountry: "US",
             },
             potentialAction: {
               "@type": "ReserveAction",
@@ -129,7 +131,7 @@ const serviceLocations = [
   {
     id: "studio",
     label: "In-Studio",
-    sub: "1234 Main Street, City, Country",
+    sub: "1040 Old Spanish Trail Slidell, LA, 70458",
     icon: MapPin,
   },
   {
@@ -1112,8 +1114,8 @@ function BookPage() {
                 <div className="mt-6 space-y-3.5">
                   {[
                     { icon: Phone, label: "Call Us", value: "(504) 350-2935", href: "tel:+15043502935", color: "primary" },
-                    { icon: Mail, label: "Email Us", value: "info@grandduke.com", href: "mailto:info@grandduke.com", color: "emerald" },
-                    { icon: MapPin, label: "Visit Our Studio", value: "1234 Main Street, City, Country", href: "#", color: "sky" },
+                    { icon: Mail, label: "Email Us", value: "info@granddukeautomotive.com", href: "mailto:info@granddukeautomotive.com", color: "emerald" },
+                    { icon: MapPin, label: "Visit Our Studio", value: "1040 Old Spanish Trail Slidell, LA, 70458", href: "#", color: "sky" },
                     { icon: Clock, label: "Hours", value: "Monday – Friday, 7:00 AM – 6:00 PM", href: "#", color: "amber" },
                   ].map(({ icon: Icon, label, value, href, color }) => (
                     <a

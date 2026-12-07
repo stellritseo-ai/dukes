@@ -488,7 +488,7 @@ export function QuoteForm() {
                           Street Address, City & Zip Code *
                         </label>
                         <Input
-                          placeholder="e.g. 1234 Main Street, Dallas, TX 75201"
+                          placeholder="e.g. 1040 Old Spanish Trail, Slidell, LA, 70458"
                           value={serviceAddress}
                           onChange={(e) => setServiceAddress(e.target.value)}
                           className="h-12 rounded-xl border-border/80 bg-surface/40 text-xs sm:text-sm focus-visible:border-primary focus-visible:bg-card"

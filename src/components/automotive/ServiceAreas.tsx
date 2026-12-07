@@ -26,7 +26,7 @@ interface CityLocation {
 }
 
 export const primaryLocations: CityLocation[] = [
-  { id: "hq", name: "1234 MAIN STREET", isHQ: true, x: 65.2, y: 36.5, status: "Fleet Base HQ" },
+  { id: "hq", name: "1040 OLD SPANISH TRAIL", isHQ: true, x: 65.2, y: 36.5, status: "Fleet Base HQ" },
   { id: "dfw", name: "DFW FORT-WORTH", x: 62.2, y: 37.0, status: "Active Corridor" },
   { id: "dallas", name: "DALLAS", x: 67.8, y: 36.8, status: "Active Corridor" },
   { id: "houston", name: "HOUSTON", x: 73.2, y: 62.5, status: "Metro Coverage" },
@@ -93,7 +93,7 @@ export function ServiceAreas() {
 
               {/* Subtitle Description */}
               <p className="mt-3 text-xs sm:text-sm md:text-base leading-relaxed text-muted-foreground">
-                Based in <strong className="text-foreground font-semibold">1234 Main Street, City, Country</strong> — our
+                Based in <strong className="text-foreground font-semibold">1040 Old Spanish Trail Slidell, LA, 70458</strong> — our
                 autonomous mobile detailing rigs travel throughout the DFW Metroplex, Dallas, Houston,
                 and surrounding corridors within our 300-mile service radius.
               </p>
@@ -306,7 +306,7 @@ export function ServiceAreas() {
                 <div>
                   <div className="text-xs font-bold text-white tracking-wide flex items-center gap-1.5 truncate">
                     <MapPin className="size-3.5 text-emerald-400 shrink-0" />
-                    <span className="truncate">1234 Main Street, City, Country</span>
+                    <span className="truncate">1040 Old Spanish Trail Slidell, LA, 70458</span>
                   </div>
                   <div className="text-[10px] text-slate-400 font-medium truncate">
                     DFW • Dallas • Houston 300-Mile Fleet Corridor
@@ -337,7 +337,7 @@ export function ServiceAreas() {
               {/* MAP BOTTOM-LEFT BADGE: Coverage Info Pill */}
               <div className="absolute left-2.5 sm:left-3.5 bottom-2.5 sm:bottom-3.5 z-30 rounded-xl border border-white/10 bg-slate-950/90 px-2.5 sm:px-3.5 py-1.5 sm:py-2 shadow-xl backdrop-blur-md max-w-[220px] sm:max-w-none">
                 <div className="text-[9px] sm:text-[10px] font-extrabold uppercase tracking-wider text-slate-400 truncate">
-                  1234 MAIN STREET HQ • 300-MILE RADIUS
+                  1040 OLD SPANISH TRAIL HQ • 300-MILE RADIUS
                 </div>
                 <div className="text-xs font-bold text-white flex items-center gap-1 sm:gap-1.5 mt-0.5 flex-wrap">
                   <span className="text-emerald-400 font-extrabold">DFW</span>

@@ -293,16 +293,16 @@ export function Footer() {
                 FLEET BASE &amp; DISPATCH
               </div>
               <div className="text-base sm:text-lg font-bold text-white mt-0.5">
-                1234 Main Street, City, Country
+                1040 Old Spanish Trail Slidell, LA, 70458
               </div>
               <div className="text-xs text-slate-300 mt-1.5 flex flex-wrap items-center gap-2">
-                <span className="text-emerald-400 font-semibold">DFW • Dallas • Houston</span>
+                <span className="text-emerald-400 font-semibold">Slidell • New Orleans • Northshore</span>
                 <span className="text-slate-500">•</span>
                 <a
-                  href="mailto:detailbrandco@gmail.com"
+                  href="mailto:info@granddukeautomotive.com"
                   className="font-semibold text-sky-400 hover:text-sky-300 hover:underline"
                 >
-                  detailbrandco@gmail.com
+                  info@granddukeautomotive.com
                 </a>
               </div>
             </div>

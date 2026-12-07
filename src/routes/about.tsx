@@ -39,7 +39,7 @@ import aboutVideo from "@/assets/about-video.mp4";
 import polishAsset from "@/assets/grand-duke-polish.jpg.asset.json";
 
 const description =
-  "About Grand Duke Automotive: 17+ years of master-tier luxury detailing, paint correction, ceramic coatings, and concierge car care across City, Country and a 300-mile corridor.";
+  "About Grand Duke Automotive: 17+ years of master-tier luxury detailing, paint correction, ceramic coatings, and concierge car care across Slidell, LA and a 300-mile corridor.";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -83,12 +83,14 @@ export const Route = createFileRoute("/about")({
             "@type": "AutomotiveBusiness",
             name: "Grand Duke Automotive",
             telephone: "+15043502935",
-            email: "detailbrandco@gmail.com",
+            email: "info@granddukeautomotive.com",
             address: {
               "@type": "PostalAddress",
-              streetAddress: "1234 Main Street",
-              addressLocality: "City",
-              addressCountry: "Country",
+              streetAddress: "1040 Old Spanish Trail",
+              addressLocality: "Slidell",
+              addressRegion: "LA",
+              postalCode: "70458",
+              addressCountry: "US",
             },
             priceRange: "$$$",
             openingHours: "Mo-Fr 00:00-24:00, Sa-Su 00:00-24:00",
@@ -365,7 +367,7 @@ function AboutPage() {
 
               {/* Welcome Narrative */}
               <p className="mt-5 text-base sm:text-lg leading-relaxed text-slate-300 font-medium max-w-3xl mx-auto text-center">
-                Welcome to Grand Duke Automotive, the premier destination for luxury automotive detailing and ceramic coating. We are not just a car wash; we are a dedicated team of automotive enthusiasts and certified technicians obsessed with the pursuit of perfection. Located in the heart of City, Country, we serve discerning car owners across a 300-mile radius who demand nothing less than absolute excellence for their prized vehicles.
+                Welcome to Grand Duke Automotive, the premier destination for luxury automotive detailing and ceramic coating. We are not just a car wash; we are a dedicated team of automotive enthusiasts and certified technicians obsessed with the pursuit of perfection. Located in the heart of Slidell, LA, we serve discerning car owners across a 300-mile radius who demand nothing less than absolute excellence for their prized vehicles.
               </p>
 
               {/* Quality Guarantee Pill */}
@@ -941,7 +943,7 @@ function AboutPage() {
               </h2>
 
               <p className="mt-6 text-sm sm:text-base leading-relaxed text-muted-foreground font-medium">
-                Based in City, Country, Grand Duke Automotive is proud to serve the surrounding region. Whether you are local to the area or driving in from out of state, our studio is equipped to handle your vehicle's needs. We also offer specialized concierge and mobile detailing services for select packages, bringing our expertise directly to your home or office.
+                Based in Slidell, LA, Grand Duke Automotive is proud to serve the surrounding region. Whether you are local to the area or driving in from out of state, our studio is equipped to handle your vehicle's needs. We also offer specialized concierge and mobile detailing services for select packages, bringing our expertise directly to your home or office.
               </p>
 
               {/* Corridor Highlights */}
@@ -953,7 +955,7 @@ function AboutPage() {
                   <div>
                     <h3 className="text-sm font-bold text-foreground">Flagship Studio Facility</h3>
                     <p className="mt-0.5 text-xs text-muted-foreground leading-relaxed">
-                      Located at 1234 Main Street, City, Country. Fully equipped with HEPA cleanroom bays and staging areas for multi-day ceramic applications.
+                      Located at 1040 Old Spanish Trail Slidell, LA, 70458. Fully equipped with HEPA cleanroom bays and staging areas for multi-day ceramic applications.
                     </p>
                   </div>
                 </div>
@@ -1006,7 +1008,7 @@ function AboutPage() {
 
                   <div className="absolute bottom-4 left-4 right-4 z-10 flex items-center justify-between rounded-xl border border-white/20 bg-black/75 p-3 text-xs text-white backdrop-blur-xl">
                     <div>
-                      <div className="font-extrabold text-sm">City, Country Base Studio</div>
+                      <div className="font-extrabold text-sm">Slidell, LA Base Studio</div>
                       <div className="text-[11px] text-slate-300">Concierge pick-up &amp; mobile fleet dispatch</div>
                     </div>
                     <a
@@ -1094,10 +1096,10 @@ function AboutPage() {
                     Studio Atelier
                   </div>
                   <div className="text-xs font-bold text-foreground truncate">
-                    1234 Main Street
+                    1040 Old Spanish Trail
                   </div>
                   <div className="text-[10.5px] text-muted-foreground truncate">
-                    City, Country
+                    Slidell, LA, 70458
                   </div>
                 </div>
               </div>

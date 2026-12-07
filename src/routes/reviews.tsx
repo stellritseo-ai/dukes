@@ -35,7 +35,7 @@ import { Input } from "@/components/ui/input";
 import { cn } from "@/lib/utils";
 
 const description =
-  "Read verified Google reviews and client testimonials for Grand Duke Automotive. 5.0-star rated luxury car detailing, paint correction, ceramic coatings, and mobile service in City, Country.";
+  "Read verified Google reviews and client testimonials for Grand Duke Automotive. 5.0-star rated luxury car detailing, paint correction, ceramic coatings, and mobile service in Slidell, LA.";
 
 export const Route = createFileRoute("/reviews")({
   head: () => ({
@@ -81,11 +81,14 @@ export const Route = createFileRoute("/reviews")({
               "@type": "AutomotiveBusiness",
               name: "Grand Duke Automotive",
               telephone: "+15043502935",
+              email: "info@granddukeautomotive.com",
               address: {
                 "@type": "PostalAddress",
-                streetAddress: "1234 Main Street",
-                addressLocality: "City",
-                addressCountry: "Country",
+                streetAddress: "1040 Old Spanish Trail",
+                addressLocality: "Slidell",
+                addressRegion: "LA",
+                postalCode: "70458",
+                addressCountry: "US",
               },
             },
             ratingValue: "5.0",
@@ -466,7 +469,7 @@ function ReviewsPage() {
 
               {/* Narrative Paragraphs */}
               <p className="mt-5 text-base sm:text-lg leading-relaxed text-slate-300 font-medium max-w-3xl mx-auto text-center">
-                At Grand Duke Automotive, we believe that a flawless finish speaks for itself—but the words of our clients speak volumes. We are honored to be the trusted choice for luxury car owners, collectors, and automotive enthusiasts across City, Country, and our surrounding 300-mile radius.
+                At Grand Duke Automotive, we believe that a flawless finish speaks for itself—but the words of our clients speak volumes. We are honored to be the trusted choice for luxury car owners, collectors, and automotive enthusiasts across Slidell, LA, and our surrounding 300-mile radius.
               </p>
 
               {/* ========================================================================= */}
@@ -909,11 +912,11 @@ function ReviewsPage() {
                 </a>
                 <span>•</span>
                 <a
-                  href="mailto:info@grandduke.com"
+                  href="mailto:info@granddukeautomotive.com"
                   className="inline-flex items-center gap-1 text-primary hover:underline font-bold"
                 >
                   <Mail className="size-3" />
-                  <span>info@grandduke.com</span>
+                  <span>info@granddukeautomotive.com</span>
                 </a>
               </div>
             </div>
@@ -966,13 +969,13 @@ function ReviewsPage() {
                     Direct Email
                   </div>
                   <a
-                    href="mailto:info@grandduke.com"
+                    href="mailto:info@granddukeautomotive.com"
                     className="text-xs font-bold text-foreground hover:text-primary truncate block"
                   >
-                    info@grandduke.com
+                    info@granddukeautomotive.com
                   </a>
                   <div className="text-[10.5px] text-muted-foreground truncate">
-                    detailbrandco@gmail.com
+                    Direct studio inbox
                   </div>
                 </div>
               </div>

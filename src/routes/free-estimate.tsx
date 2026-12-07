@@ -83,13 +83,15 @@ export const Route = createFileRoute("/free-estimate")({
             "@type": "AutomotiveBusiness",
             name: "Grand Duke Automotive",
             telephone: "+15043502935",
-            email: "info@grandduke.com",
+            email: "info@granddukeautomotive.com",
             priceRange: "$$$",
             address: {
               "@type": "PostalAddress",
-              streetAddress: "1234 Main Street",
-              addressLocality: "City",
-              addressCountry: "Country",
+              streetAddress: "1040 Old Spanish Trail",
+              addressLocality: "Slidell",
+              addressRegion: "LA",
+              postalCode: "70458",
+              addressCountry: "US",
             },
             openingHours: "Mo-Fr 07:00-18:00",
           },
@@ -1070,17 +1072,14 @@ function FreeEstimatePage() {
                     Email Us
                   </div>
                   <a
-                    href="mailto:info@grandduke.com"
+                    href="mailto:info@granddukeautomotive.com"
                     className="mt-1 block text-sm font-bold text-foreground hover:text-primary transition-colors truncate"
                   >
-                    info@grandduke.com
+                    info@granddukeautomotive.com
                   </a>
-                  <a
-                    href="mailto:detailbrandco@gmail.com"
-                    className="text-xs text-muted-foreground hover:text-primary transition-colors truncate block"
-                  >
-                    detailbrandco@gmail.com
-                  </a>
+                  <div className="text-xs text-muted-foreground truncate">
+                    Direct studio &amp; quote inbox
+                  </div>
                 </div>
                 <div className="mt-4 pt-3 border-t border-border/50 text-[11px] text-muted-foreground">
                   Send vehicle specs or photos
@@ -1096,10 +1095,10 @@ function FreeEstimatePage() {
                     Visit Our Studio
                   </div>
                   <div className="mt-1 text-sm font-bold text-foreground">
-                    1234 Main Street
+                    1040 Old Spanish Trail
                   </div>
                   <div className="text-xs text-muted-foreground">
-                    City, Country
+                    Slidell, LA, 70458
                   </div>
                 </div>
                 <div className="mt-4 pt-3 border-t border-border/50 text-[11px] text-muted-foreground">

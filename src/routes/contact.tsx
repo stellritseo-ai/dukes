@@ -39,7 +39,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { cn } from "@/lib/utils";
 
 const description =
-  "Contact Grand Duke Automotive in City, Country. Speak directly with Master Technicians for luxury auto detailing, ceramic coatings, paint correction, and mobile concierge services.";
+  "Contact Grand Duke Automotive in Slidell, LA. Speak directly with Master Technicians for luxury auto detailing, ceramic coatings, paint correction, and mobile concierge services.";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -83,12 +83,14 @@ export const Route = createFileRoute("/contact")({
             "@type": "AutomotiveBusiness",
             name: "Grand Duke Automotive",
             telephone: "+15043502935",
-            email: "info@grandduke.com",
+            email: "info@granddukeautomotive.com",
             address: {
               "@type": "PostalAddress",
-              streetAddress: "1234 Main Street",
-              addressLocality: "City",
-              addressCountry: "Country",
+              streetAddress: "1040 Old Spanish Trail",
+              addressLocality: "Slidell",
+              addressRegion: "LA",
+              postalCode: "70458",
+              addressCountry: "US",
             },
             openingHours: "Mo-Fr 07:00-18:00, Sa 08:00-16:00",
             areaServed: "300-Mile Radius",
@@ -435,16 +437,10 @@ function ContactPage() {
                   </div>
                   <h3 className="text-lg font-bold text-foreground mt-0.5">Email Us</h3>
                   <a
-                    href="mailto:info@grandduke.com"
-                    className="mt-2 block text-base font-black text-foreground hover:text-primary transition-colors tracking-tight truncate"
+                    href="mailto:info@granddukeautomotive.com"
+                    className="mt-2 block text-sm font-black text-foreground hover:text-primary transition-colors tracking-tight truncate"
                   >
-                    info@grandduke.com
-                  </a>
-                  <a
-                    href="mailto:detailbrandco@gmail.com"
-                    className="block text-xs font-semibold text-muted-foreground hover:text-primary transition-colors mt-0.5 truncate"
-                  >
-                    detailbrandco@gmail.com
+                    info@granddukeautomotive.com
                   </a>
                   <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
                     Send us your questions, photos of your vehicle, or service inquiries. We respond to all emails within 24 hours.
@@ -468,10 +464,10 @@ function ContactPage() {
                   </div>
                   <h3 className="text-lg font-bold text-foreground mt-0.5">Visit Our Studio</h3>
                   <div className="mt-2 text-sm font-extrabold text-foreground leading-snug">
-                    1234 Main Street
+                    1040 Old Spanish Trail
                   </div>
                   <div className="text-xs text-muted-foreground font-semibold">
-                    City, Country
+                    Slidell, LA, 70458
                   </div>
                   <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
                     Stop by to see our state-of-the-art facility, meet our Master Technicians, and discuss your vehicle in person.
@@ -851,7 +847,7 @@ function ContactPage() {
         </section>
 
         {/* ========================================================================= */}
-        {/* SECTION 5: SERVING CITY, COUNTRY & BEYOND                                 */}
+        {/* SECTION 5: SERVING SLIDELL, LA & BEYOND                                   */}
         {/* ========================================================================= */}
         <section id="serving-community" className="relative overflow-hidden py-16 sm:py-24 bg-surface/60 border-y border-border/70">
           <div className="site-shell relative z-10 grid items-center gap-12 lg:grid-cols-12 lg:gap-14">
@@ -864,14 +860,14 @@ function ContactPage() {
                 </div>
 
                 <h2 className="text-2xl font-extrabold tracking-tight text-foreground sm:text-3xl lg:text-[36px] lg:leading-[1.2]">
-                  Serving City, Country{" "}
+                  Serving Slidell, LA{" "}
                   <span className="bg-gradient-to-r from-primary via-blue-600 to-sky-500 bg-clip-text text-transparent">
                     &amp; Beyond
                   </span>
                 </h2>
 
                 <p className="mt-4 text-sm sm:text-base leading-relaxed text-muted-foreground font-medium">
-                  Our studio is conveniently located in the heart of City, Country, and we proudly serve discerning vehicle owners across a 300-mile radius.
+                  Our studio is conveniently located in the heart of Slidell, LA, and we proudly serve discerning vehicle owners across a 300-mile radius.
                 </p>
               </div>
 
@@ -891,7 +887,7 @@ function ContactPage() {
                         Grand Duke Automotive
                       </div>
                       <div className="text-xs text-muted-foreground">
-                        1234 Main Street, City, Country
+                        1040 Old Spanish Trail Slidell, LA, 70458
                       </div>
                     </div>
                   </div>
@@ -965,7 +961,7 @@ function ContactPage() {
 
                   <div className="absolute bottom-4 left-4 right-4 z-10 flex items-center justify-between rounded-xl border border-white/20 bg-black/75 p-3 text-xs text-white backdrop-blur-xl">
                     <div>
-                      <div className="font-extrabold text-sm">1234 Main Street, City, Country</div>
+                      <div className="font-extrabold text-sm">1040 Old Spanish Trail Slidell, LA, 70458</div>
                       <div className="text-[11px] text-slate-300">Studio &amp; Mobile Concierge Fleet Base</div>
                     </div>
                     <a
@@ -1083,11 +1079,11 @@ function ContactPage() {
               </a>
 
               <a
-                href="mailto:info@grandduke.com"
+                href="mailto:info@granddukeautomotive.com"
                 className="inline-flex h-12 items-center gap-2 rounded-full border border-border/80 bg-card px-6 text-xs sm:text-sm font-bold text-foreground shadow-xs transition-all hover:border-primary/40 hover:text-primary"
               >
                 <Mail className="size-4 text-primary" />
-                <span>info@grandduke.com</span>
+                <span>info@granddukeautomotive.com</span>
               </a>
             </div>
           </div>
