@@ -12,6 +12,9 @@ const isVercel = Boolean(
   process.env.NITRO_PRESET === "vercel"
 );
 
+const nitroPreset =
+  process.env.NITRO_PRESET || (isVercel ? "vercel" : "node-server");
+
 export default defineConfig({
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
@@ -19,7 +22,7 @@ export default defineConfig({
     server: { entry: "server" },
   },
   nitro: {
-    preset: isVercel ? "vercel" : undefined,
+    preset: nitroPreset,
   },
 });
 
